@@ -1,0 +1,5 @@
+main.py usr/lib/chatty/
+terminal.py usr/lib/chatty/
+packaging/chatty usr/bin/
+packaging/chatty.desktop usr/share/applications/
+packaging/chatty.svg usr/share/icons/hicolor/scalable/apps/

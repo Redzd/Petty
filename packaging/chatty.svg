@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="512mm"
+   height="517mm"
+   viewBox="0 0 512 517"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.3 (0d15f75042, 2025-12-25)"
+   sodipodi:docname="chatty.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.25"
+     inkscape:cx="750"
+     inkscape:cy="1050"
+     inkscape:window-width="1366"
+     inkscape:window-height="731"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1">
+    <rect
+       x="910"
+       y="806.66667"
+       width="163.33333"
+       height="133.33333"
+       id="rect17" />
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <rect
+       style="fill:#000000;stroke-width:0.264583"
+       id="rect2"
+       width="277.8125"
+       height="244.13826"
+       x="112.54038"
+       y="124.62145"
+       ry="36.512501" />
+    <rect
+       style="fill:#000000;stroke-width:0.264583"
+       id="rect3"
+       width="2.405303"
+       height="4.810606"
+       x="-225.5385"
+       y="229.70644" />
+    <ellipse
+       style="fill:#f9f9f9;stroke-width:0.264583"
+       id="path3"
+       cx="250.61526"
+       cy="237.66798"
+       rx="76.969696"
+       ry="65.54451" />
+    <path
+       style="fill:#f9f9f9;stroke-width:0.264583"
+       d="m 189.6168,270.75693 -15.875,34.39584"
+       id="path5" />
+    <path
+       style="fill:#f9f9f9;stroke-width:0.264583"
+       d="m 215.19319,286.63193 -32.63195,24.69446"
+       id="path6" />
+    <path
+       style="fill:#f9f9f9;stroke-width:0.264583"
+       d="m 224.01263,280.45832 c -27.34028,26.45833 -22.93056,-14.1111 -22.93056,-14.1111 l -7.05555,41.4514 3.52777,-1.7639"
+       id="path7" />
+    <rect
+       style="fill:#00ff00;stroke-width:0.297582"
+       id="rect10"
+       width="75.67083"
+       height="8.1138887"
+       x="232.65567"
+       y="260.70276"
+       ry="4.0569444" />
+    <text
+       xml:space="preserve"
+       transform="matrix(0.26458333,0,0,0.26458333,-24.695704,0)"
+       id="text17"
+       style="writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect17);fill:#000000" />
+    <rect
+       style="fill:#000000;stroke-width:0.127588"
+       id="rect18"
+       width="62.385342"
+       height="5.9261956"
+       x="282.54922"
+       y="-40.653408"
+       transform="matrix(0.63503325,0.7724848,-0.6987469,0.71536897,0,0)"
+       inkscape:transform-center-x="-2.2352253"
+       inkscape:transform-center-y="1.4025859"
+       ry="2.9630978" />
+    <rect
+       style="fill:#000000;stroke-width:0.127588"
+       id="rect19"
+       width="62.385342"
+       height="5.9261956"
+       x="42.01815"
+       y="311.31567"
+       transform="matrix(0.92563256,-0.37842353,0.4769603,0.87892484,0,0)"
+       inkscape:transform-center-x="-2.0004271"
+       inkscape:transform-center-y="-1.7209776"
+       ry="2.9630978" />
+  </g>
+</svg>

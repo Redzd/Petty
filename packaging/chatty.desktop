@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Chatty
+Comment=A simple terminal emulator
+Exec=chatty
+Icon=chatty
+Terminal=false
+Type=Application
+Categories=System;TerminalEmulator;

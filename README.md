@@ -1,13 +1,12 @@
-# Chatty
+# Petty
 
 **A simple terminal emulator for Linux, built with Python, GTK4 and VTE.**
 
-Chatty is a lightweight terminal emulator project focused on providing a straightforward terminal experience with a clean GTK interface.
+Petty is a lightweight terminal emulator project focused on providing a straightforward terminal experience with a clean GTK interface.
 
-Currently in its early development stage, Chatty aims to grow into a customizable terminal emulator with its own features and identity.
+Currently in its early development stage, Petty aims to grow into a customizable terminal emulator with its own features and identity.
 
-# WARNING: I don't recommend this to be used in daily driver as it is still unstable and not fully polished yet
-
+# WARNING: I don't recommend using this as a daily driver. It is still unstable and not fully polished yet.
 
 ## Features
 
@@ -27,7 +26,7 @@ Currently in its early development stage, Chatty aims to grow into a customizabl
 
 ## Requirements
 
-Chatty currently requires:
+Petty currently requires:
 
 - Linux
 - Python 3
@@ -44,13 +43,13 @@ Download the latest `.deb` package from the GitHub Releases page.
 Install it using:
 
 ```bash
-sudo apt install ./chatty_0.1-1_all.deb
+sudo apt install ./petty_0.1.1-1_all.deb
 ```
 
 ### Uninstalling
 
 ```bash
-sudo apt remove chatty
+sudo apt remove petty
 ```
 
 ## Building from Source
@@ -58,13 +57,13 @@ sudo apt remove chatty
 Clone the repository:
 
 ```bash
-git clone https://github.com/Redzd/chatty.git
-cd chatty
+git clone https://github.com/Redzd/Petty.git
+cd petty
 ```
 
 Install the required dependencies using your distribution's package manager.
 
-Run Chatty:
+Run Petty:
 
 ```bash
 python3 main.py
@@ -89,7 +88,7 @@ The resulting `.deb` package will be generated in the parent directory.
 ## Project Structure
 
 ```text
-chatty/
+petty/
 ├── debian/
 │   ├── changelog
 │   ├── control
@@ -99,9 +98,9 @@ chatty/
 │   └── source/
 │       └── format
 ├── packaging/
-│   ├── chatty
-│   ├── chatty.desktop
-│   └── chatty.svg
+│   ├── petty
+│   ├── petty.desktop
+│   └── petty.svg
 ├── LICENSE
 ├── main.py
 ├── terminal.py
@@ -110,9 +109,9 @@ chatty/
 
 ## Development Status
 
-**Current version: 0.1 — Dahliah**
+**Current version: 0.1.1 — Dahliah Hotfix**
 
-Chatty is currently in its initial development stage.
+Petty is currently in its early development stage.
 
 Planned improvements include:
 
@@ -125,6 +124,6 @@ These are development goals, not currently supported features.
 
 ## License
 
-Chatty is licensed under the [MIT License](LICENSE).
+Petty is licensed under the [MIT License](LICENSE).
 
 Copyright © 2026 Red.

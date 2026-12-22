@@ -1,5 +1,5 @@
-main.py usr/lib/chatty/
-terminal.py usr/lib/chatty/
-packaging/chatty usr/bin/
-packaging/chatty.desktop usr/share/applications/
-packaging/chatty.svg usr/share/icons/hicolor/scalable/apps/
+main.py usr/lib/petty/
+terminal.py usr/lib/petty/
+packaging/petty usr/bin/
+packaging/petty.desktop usr/share/applications/
+packaging/petty.svg usr/share/icons/hicolor/scalable/apps/

@@ -8,7 +8,7 @@ gi.require_version("Vte", "3.91")
 from gi.repository import Gtk, Vte, GLib, Gdk
 
 
-class ChattyTerminal:
+class PettyTerminal:
     def __init__(self):
         self.terminal = Vte.Terminal()
 

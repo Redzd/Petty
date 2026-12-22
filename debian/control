@@ -1,4 +1,4 @@
-Source: chatty
+Source: petty
 Section: utils
 Priority: optional
 Maintainer: Red <149219193+Redzd@users.noreply.github.com>
@@ -6,7 +6,7 @@ Build-Depends: debhelper (>= 13)
 Standards-Version: 4.6.2
 Rules-Requires-Root: no
 
-Package: chatty
+Package: petty
 Architecture: all
 Depends: ${misc:Depends}, python3, python3-gi, gir1.2-gtk-4.0, gir1.2-vte-3.91
 Description: A simple terminal emulator

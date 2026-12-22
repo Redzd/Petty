@@ -4,7 +4,7 @@ __pycache__/
 
 # Debian build artifacts
 debian/.debhelper/
-debian/chatty/
+debian/petty/
 debian/files
 debian/*.substvars
 debian/*.debhelper

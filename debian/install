@@ -3,3 +3,4 @@ terminal.py usr/lib/petty/
 packaging/petty usr/bin/
 packaging/io.github.redzd.petty.desktop usr/share/applications/
 packaging/petty.svg usr/share/icons/hicolor/scalable/apps/
+debian/petty.1 usr/share/man/man1/

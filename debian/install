@@ -1,5 +1,5 @@
 main.py usr/lib/petty/
 terminal.py usr/lib/petty/
 packaging/petty usr/bin/
-packaging/petty.desktop usr/share/applications/
+packaging/io.github.redzd.petty.desktop usr/share/applications/
 packaging/petty.svg usr/share/icons/hicolor/scalable/apps/

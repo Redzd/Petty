@@ -24,7 +24,11 @@ class Petty(Gtk.Application):
         window.set_default_size(800, 500)
         window.present()
 
-        GLib.idle_add(petty_terminal.terminal.grab_focus)
+        def focus_terminal():
+            petty_terminal.terminal.grab_focus()
+            return GLib.SOURCE_REMOVE
+
+        GLib.idle_add(focus_terminal)
 
 
 app = Petty()
